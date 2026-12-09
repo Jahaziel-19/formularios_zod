@@ -1,0 +1,15 @@
+{
+  "name": "formularios_zod",
+  "version": "1.0.0",
+  "description": "Formulario de registro con validación en tiempo real utilizando Zod.",
+  "scripts": {
+    "test": "node --test"
+  },
+  "keywords": [
+    "zod",
+    "formularios",
+    "validacion",
+    "javascript"
+  ],
+  "license": "ISC"
+}
